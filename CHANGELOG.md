@@ -5,6 +5,13 @@ Format mengikuti Keep a Changelog dan Semantic Versioning.
 
 ## [Unreleased]
 
+## [1.0.11] - 2026-12-01
+
+### Changed
+
+- Add GNU General Public License v3
+- Merge pull request #1 from alamsyahkuba/alamsyahkuba-patch-1
+
 ## [1.0.10] - 2026-11-15
 
 ### Changed

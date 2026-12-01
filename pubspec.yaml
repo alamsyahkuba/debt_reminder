@@ -1,7 +1,7 @@
 name: debt_reminder
 description: "Aplikasi catatan dan pengingat hutang, offline-first untuk Android."
 publish_to: "none"
-version: 1.0.10+11
+version: 1.0.11+12
 
 environment:
   sdk: ^3.13.5
